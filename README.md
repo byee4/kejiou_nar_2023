@@ -11,7 +11,7 @@ ribosomes in a poly-ADP ribosylation dependent manner to induce translational st
 
 | Data | Accession / location | Notes |
 |---|---|---|
-| PKM2 eCLIP (HepG2, 2 IP + 2 size-matched inputs) | GEO GSE229167 | Cited in Methods ("All sequence data was deposited to GEO (GSE229167)"). As of 2026-12-02 the GEO page for GSE229167 reports the series as private. |
+| PKM2 eCLIP (HepG2, 2 IP + 2 size-matched inputs) | GEO GSE229167 | Cited in Methods ("All sequence data was deposited to GEO (GSE229167)"). As of 2026-12-02 the GEO page for GSE229167 reports the series as private, and it is being left private for now. Contact the corresponding authors for access. |
 | PKM2 eCLIP browser tracks | UCSC track hub `https://s3-us-west-1.amazonaws.com/sauron-yeo/20170112_PKM2_CLIP/hub.txt` | Data Availability. The Figure 3J legend spells the bucket `sauronyeo`, which does not exist; `sauron-yeo` (Data Availability) is correct. This 2017 hub was built by co-authors, not by the code here. |
 | Ribosome profiling / RNA-seq (HEK293T shPKM) | GEO GSE202881 | Co-author data (Cenik lab); not processed here. |
 | Proteomics | ProteomeXchange PXD038978, MassIVE MSV000090938 | Co-author data. |
