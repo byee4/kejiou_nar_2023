@@ -1,0 +1,28 @@
+#!/usr/bin/env eCLIP_full_IDR_pipeline_2inputs_scatter
+
+chrom_sizes: 
+  class: File
+  path: /projects/ps-yeolab4/software/eclipidrmergepeaks/0.1.0/examples/inputs/hg19.chrom.sizes
+species: hg19
+samples:
+  - 
+    - name: rep1
+      ip_bam: 
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2-IP_R1_PMK2.merged.r2.bam
+      input_bam:
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2_IN_R1_M_S17_L001_R1_001.unassigned.adapterTrim.round2.rmRep.rmDup.sorted.r2.bam
+      peak_clusters:
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2-IP_R1_PMK2.merged.r2.peaks.bed
+    - name: rep2
+      ip_bam: 
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2-IP_R2_PMK2.merged.r2.bam
+      input_bam:
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2-IN_R2_M_S19_L001_R1_001.unassigned.adapterTrim.round2.rmRep.rmDup.sorted.r2.bam
+      peak_clusters:
+        class: File
+        path: <pkm_collaborate_dir>/processed_data_v1/PKM2-IP_R2_PMK2.merged.r2.peaks.bed
